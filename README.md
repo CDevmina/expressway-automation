@@ -1,6 +1,6 @@
 # Expressway Automation
 
-[![CI](https://github.com/CDevmina/IOT/actions/workflows/ci.yml/badge.svg)](https://github.com/CDevmina/IOT/actions/workflows/ci.yml)
+[![CI](https://github.com/CDevmina/expressway-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/CDevmina/expressway-automation/actions/workflows/ci.yml)
 
 A number plate reader for an expressway entrance gate. Point it at a photo or a camera feed and it finds each vehicle, reads its Sri Lankan plate, and decides whether the gate should open. Motorcycles get flagged, because they aren't allowed on Sri Lankan expressways.
 
@@ -60,7 +60,7 @@ Every plate that's close enough to read comes out right. The street shots are th
 With Docker:
 
 ```bash
-git clone https://github.com/CDevmina/IOT.git && cd IOT
+git clone https://github.com/CDevmina/expressway-automation.git && cd expressway-automation
 docker compose up --build
 ```
 
