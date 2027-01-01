@@ -1,4 +1,4 @@
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 # OpenCV needs these even in headless use (ultralytics pulls in the full build)
 RUN apt-get update \
